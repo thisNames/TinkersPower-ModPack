@@ -74,7 +74,7 @@
 		maxLevel = 3
 		#火元素攻击的基础点燃时长（秒），随等级按倍率增长。
 		#Range: 0.0 ~ 120.0
-		burnDuration = 0.0
+		burnDuration = 5
 		#火元素攻击的基础伤害，不依赖元素反应，随等级按倍率增长。
 		#Range: 0.0 ~ 100.0
 		centerDamage = 5.0
@@ -170,4 +170,3 @@
 		useVanillaIce = false
 		#是否还原斯巴达的武器：冰火传说（SWIAF）雷元素武器默认特效（击退 + 落雷）。false = 拦截，由本模组元素攻击接管（默认）；true = 还原 SWIAF 源特效。
 		useVanillaLightning = false
-
