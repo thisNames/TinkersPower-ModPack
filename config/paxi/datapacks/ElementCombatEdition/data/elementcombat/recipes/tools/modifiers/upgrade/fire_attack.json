@@ -1,0 +1,36 @@
+{
+    "type": "tconstruct:modifier",
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "tconstruct"
+        }
+    ],
+    "inputs": [
+        {
+            "item": "iceandfire:fire_dragon_heart"
+        },
+        {
+            "item": "tconstruct:cinderslime_ingot"
+        },
+        {
+            "item": "tconstruct:cinderslime_ingot"
+        },
+        {
+            "item": "iceandfire:fire_dragon_blood"
+        },
+        {
+            "item": "iceandfire:fire_dragon_blood"
+        }
+    ],
+    "level": {
+        "max": 3
+    },
+    "result": "elementcombat:fire_attack",
+    "slots": {
+        "upgrades": 1
+    },
+    "tools": {
+        "tag": "tconstruct:modifiable/melee/primary"
+    }
+}

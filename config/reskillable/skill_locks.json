@@ -1009,16 +1009,16 @@
             "magic:19"
         ],
         "tp_dragon_heart:dragons_heart_fire": [
-            "attack:19",
-            "magic:19"
+            "attack:24",
+            "magic:24"
         ],
         "tp_dragon_heart:dragons_heart_ice": [
-            "attack:19",
-            "magic:19"
+            "attack:24",
+            "magic:24"
         ],
         "tp_dragon_heart:dragons_heart_lightning": [
-            "attack:19",
-            "magic:19"
+            "attack:24",
+            "magic:24"
         ],
         "vinery:straw_hat": [
             "farming:20"

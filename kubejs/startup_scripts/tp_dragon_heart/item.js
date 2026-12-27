@@ -1,5 +1,5 @@
 /**
- * 是否携带巨龙饰品 
+ * 是否携带巨龙饰品
  * @param {Internal.SlotContext} ctx 饰品上下文
  * @param {Special.Item} item 物品 ID
  * @param {"xat:fire" | "xat:ice" | "xat:lightning"} type 巨龙类型
@@ -23,7 +23,7 @@ StartupEvents.registry("item", event =>
     const _xat = id => "xat:" + id;
     const _ice = id => "iceandfire:" + id;
     const _dret = id => "dreadsteel:" + id;
-    const _idb = id => "if_dragon_blessings:" + id;
+    const _idb = id => "elementcombat:" + id;
 
     // 龙心
     const heartFire = event.create(_this("dragons_heart_fire"), "basic");
@@ -74,7 +74,7 @@ StartupEvents.registry("item", event =>
     heartFire
         .maxStackSize(1)
         .rarity("epic")
-        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_fire.text1"))
+        // .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_fire.text1"))
         .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_fire.text2").yellow())
         .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_fire.text3").gold())
         .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_fire.text4").gold())
@@ -83,7 +83,7 @@ StartupEvents.registry("item", event =>
     heartIce
         .maxStackSize(1)
         .rarity("epic")
-        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_ice.text1"))
+        // .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_ice.text1"))
         .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_ice.text2").color(Color.CYAN_DYE))
         .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_ice.text3").gold())
         .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_ice.text4").gold())
@@ -92,7 +92,7 @@ StartupEvents.registry("item", event =>
     heartLightning
         .maxStackSize(1)
         .rarity("epic")
-        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text1"))
+        // .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text1"))
         .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text2").lightPurple())
         .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text3").red())
         .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text4").gold())

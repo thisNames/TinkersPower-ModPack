@@ -37,7 +37,7 @@
     "files.insertFinalNewline": true,
     "files.trimFinalNewlines": true,
     "files.trimTrailingWhitespace": true,
-    "editor.formatOnSave": true,
+    "editor.formatOnSave": false,
     "editor.detectIndentation": false,
     "editor.tabSize": 4,
     "editor.insertSpaces": true,
@@ -61,5 +61,6 @@
     "js/ts.format.placeOpenBraceOnNewLineForFunctions": true,
     "js/ts.format.placeOpenBraceOnNewLineForControlBlocks": true,
     "html.format.wrapLineLength": 0,
-    "html.format.wrapAttributes": "preserve"
+    "html.format.wrapAttributes": "preserve",
+    "explorer.compactFolders": true
 }

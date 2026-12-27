@@ -1,0 +1,36 @@
+{
+    "type": "tconstruct:modifier",
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "tconstruct"
+        }
+    ],
+    "inputs": [
+        {
+            "item": "iceandfire:lightning_dragon_heart"
+        },
+        {
+            "item": "tconstruct:manyullyn_ingot"
+        },
+        {
+            "item": "tconstruct:manyullyn_ingot"
+        },
+        {
+            "item": "iceandfire:lightning_dragon_blood"
+        },
+        {
+            "item": "iceandfire:lightning_dragon_blood"
+        }
+    ],
+    "level": {
+        "max": 3
+    },
+    "result": "elementcombat:lightning_attack",
+    "slots": {
+        "upgrades": 1
+    },
+    "tools": {
+        "tag": "tconstruct:modifiable/melee/primary"
+    }
+}

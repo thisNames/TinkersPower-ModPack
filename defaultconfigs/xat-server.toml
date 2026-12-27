@@ -662,7 +662,7 @@
 		damageTypesToIgnore = []
 		#变身时应用的属性修正。格式：Name:attribute, Amount:value, Operation:0|1|2
 		attributes = [
-			"Name:minecraft:generic.movement_speed, Amount:0.2, Operation:1", 
+			"Name:minecraft:generic.movement_speed, Amount:0.2, Operation:1",
 			"Name:minecraft:generic.attack_speed, Amount:0.2, Operation:1",
 			"Name:minecraft:generic.max_health, Amount:0.2, Operation:1",
 			"Name:minecraft:generic.armor_toughness, Amount:0.15, Operation:1",
@@ -845,7 +845,7 @@
 				"minecraft:netherite_boots;0.08",
 				# 海龟帽（龟壳，中等头部单件）
 				"minecraft:turtle_helmet;0.05",
-				
+
 				# ===== Tinkers' Construct 3 及附属盔甲重量 =====
 				# 史莱姆 slime（凝胶，最轻）
 				"tconstruct:slime_helmet;0.04",
@@ -1459,7 +1459,7 @@
 					#处于该元素形态时获得的效果
 					effectsToAdd = []
 					#该元素形态免疫的效果
-					effectsToRemove = ["lycanitesmobs:smouldering", "if_dragon_blessings:blaze"]
+					effectsToRemove = ["lycanitesmobs:smouldering", "elementcombat:blaze"]
 					#伤害规则。格式：[onAttacked:|onHurt:|onDamaged:][eleFire:]type[;category][;[isTrue:]entity][;maxDamage[;multiplier]]
 					#类型：* / 旧版 ID(inFire, mob) / 注册表 ID / #标签；类别：isFire, isMagic, isIce, isPoison……；倍率默认为 0(免疫)
 					#示例：onHurt:*;isFire;isTrue:minecraft:blaze;5.0;0.1
@@ -1515,7 +1515,7 @@
 					#处于该元素形态时获得的效果
 					effectsToAdd = []
 					#该元素形态免疫的效果
-					effectsToRemove = ["if_dragon_blessings:frozen"]
+					effectsToRemove = ["elementcombat:frozen"]
 					#伤害规则。格式：[onAttacked:|onHurt:|onDamaged:][eleFire:]type[;category][;[isTrue:]entity][;maxDamage[;multiplier]]
 					#类型：* / 旧版 ID(inFire, mob) / 注册表 ID / #标签；类别：isFire, isMagic, isIce, isPoison……；倍率默认为 0(免疫)
 					#示例：onHurt:*;isFire;isTrue:minecraft:blaze;5.0;0.1
@@ -1575,7 +1575,7 @@
 					#处于该元素形态时获得的效果
 					effectsToAdd = []
 					#该元素形态免疫的效果
-					effectsToRemove = ["lycanitesmobs:paralysis", "if_dragon_blessings:shocked"]
+					effectsToRemove = ["lycanitesmobs:paralysis", "elementcombat:shocked"]
 					#伤害规则。格式：[onAttacked:|onHurt:|onDamaged:][eleFire:]type[;category][;[isTrue:]entity][;maxDamage[;multiplier]]
 					#类型：* / 旧版 ID(inFire, mob) / 注册表 ID / #标签；类别：isFire, isMagic, isIce, isPoison……；倍率默认为 0(免疫)
 					#示例：onHurt:*;isFire;isTrue:minecraft:blaze;5.0;0.1
@@ -1731,18 +1731,18 @@
 	#食用时恢复法力的物品。格式：item_id;amount 或 #tag;amount
 	#附加 % 以恢复最大法力的百分比而非固定数值
 	recovery = [
-		"xat:dwarf_stout;100%", 
-		"xat:elf_sap;100%", 
-		"xat:faelis_food;100%", 
-		"xat:fairy_dew;100%", 
-		"xat:goblin_soup;100%", 
-		"xat:titan_spirit;100%", 
-		"xat:taurus_tea;100%", 
-		"xat:dragon_gem;100%", 
-		"xat:mana_crystal;100%", 
-		"xat:mana_reagent;100%", 
-		"xat:mana_candy;50", 
-		"minecraft:golden_apple;20", 
+		"xat:dwarf_stout;100%",
+		"xat:elf_sap;100%",
+		"xat:faelis_food;100%",
+		"xat:fairy_dew;100%",
+		"xat:goblin_soup;100%",
+		"xat:titan_spirit;100%",
+		"xat:taurus_tea;100%",
+		"xat:dragon_gem;100%",
+		"xat:mana_crystal;100%",
+		"xat:mana_reagent;100%",
+		"xat:mana_candy;50",
+		"minecraft:golden_apple;20",
 		"minecraft:enchanted_golden_apple;50",
 		"tconstruct:jeweled_apple;10",
 		"create:honeyed_apple;2",
@@ -1905,7 +1905,7 @@
 			#处于该元素形态时获得的效果
 			effectsToAdd = []
 			#该元素形态免疫的效果
-			effectsToRemove = ["lycanitesmobs:smouldering", "iceandfire:melt", "if_dragon_blessings:blaze"]
+			effectsToRemove = ["lycanitesmobs:smouldering", "iceandfire:melt", "elementcombat:blaze"]
 			#伤害规则。格式：[onAttacked:|onHurt:|onDamaged:][eleFire:]type[;category][;[isTrue:]entity][;maxDamage[;multiplier]]
 			#类型：* / 旧版 ID(inFire, mob) / 注册表 ID / #标签；类别：isFire, isMagic, isIce, isPoison……；倍率默认为 0(免疫)
 			#示例：onHurt:*;isFire;isTrue:minecraft:blaze;5.0;0.1
@@ -1935,7 +1935,7 @@
 			#处于该元素形态时获得的效果
 			effectsToAdd = []
 			#该元素形态免疫的效果
-			effectsToRemove = ["iceandfire:frostbite", "iceandfire:frostburn", "if_dragon_blessings:frozen"]
+			effectsToRemove = ["iceandfire:frostbite", "iceandfire:frostburn", "elementcombat:frozen"]
 			#伤害规则。格式：[onAttacked:|onHurt:|onDamaged:][eleFire:]type[;category][;[isTrue:]entity][;maxDamage[;multiplier]]
 			#类型：* / 旧版 ID(inFire, mob) / 注册表 ID / #标签；类别：isFire, isMagic, isIce, isPoison……；倍率默认为 0(免疫)
 			#示例：onHurt:*;isFire;isTrue:minecraft:blaze;5.0;0.1
@@ -1969,7 +1969,7 @@
 			#处于该元素形态时获得的效果
 			effectsToAdd = []
 			#该元素形态免疫的效果
-			effectsToRemove = ["lycanitesmobs:paralysis", "iceandfire:voltage", "if_dragon_blessings:shocked"]
+			effectsToRemove = ["lycanitesmobs:paralysis", "iceandfire:voltage", "elementcombat:shocked"]
 			#伤害规则。格式：[onAttacked:|onHurt:|onDamaged:][eleFire:]type[;category][;[isTrue:]entity][;maxDamage[;multiplier]]
 			#类型：* / 旧版 ID(inFire, mob) / 注册表 ID / #标签；类别：isFire, isMagic, isIce, isPoison……；倍率默认为 0(免疫)
 			#示例：onHurt:*;isFire;isTrue:minecraft:blaze;5.0;0.1
@@ -2640,4 +2640,3 @@
 	lycanitesMobs = true
 	#Defiled Lands：凶蛮打击可使用其流血效果
 	defiledLands = false
-

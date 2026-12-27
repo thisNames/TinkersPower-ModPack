@@ -1,0 +1,48 @@
+
+[reaction]
+	#全局粒子扩散范围系数：作用于所有反应，实际系数 = 全局 × 各反应局部系数。1.0 = 现状不变。
+	#Range: 0.2 ~ 3.0
+	globalParticleSpreadScale = 1.0
+
+	[reaction.melt]
+		#融化反应粒子扩散范围系数：1.0 = 现状不变；<1 收缩（粒子更集中），>1 扩大。
+		#Range: 0.2 ~ 3.0
+		particleSpreadScale = 1.0
+
+	[reaction.superconduct]
+		#超导反应粒子扩散范围系数：1.0 = 现状不变；<1 收缩（粒子更集中），>1 扩大。
+		#Range: 0.2 ~ 3.0
+		particleSpreadScale = 1.0
+
+	[reaction.overload]
+		#超载反应粒子扩散范围系数：1.0 = 现状不变；<1 收缩（粒子更集中），>1 扩大。
+		#Range: 0.2 ~ 3.0
+		particleSpreadScale = 0.5
+
+[element]
+
+	[element.lightning]
+		#闪电链外层光晕颜色（十六进制 0xRRGGBB）。默认亮紫 0xB44DFF。
+		#Range: 0 ~ 16777215
+		outerColor = 11816447
+		#闪电链内芯颜色（十六进制 0xRRGGBB）。默认白色 0xFFFFFF。
+		#Range: 0 ~ 16777215
+		innerColor = 16777215
+		#闪电链外层光晕的不透明度系数（0~1）。1.0 为完全不透明。
+		#Range: 0.0 ~ 1.0
+		outerOpacity = 0.9
+		#闪电链内芯的不透明度系数（0~1）。1.0 为完全不透明。
+		#Range: 0.0 ~ 1.0
+		innerOpacity = 1.0
+		#闪电链宽度系数：越大越粗、越小越细。
+		#Range: 0.2 ~ 3.0
+		chainWidth = 0.5
+		#闪电链蔓延成型时长（tick）。0 = 瞬时成型（默认）；想蔓延推荐 5（有蔓延感且不拖沓）。
+		#Range: 0 ~ 20
+		spreadDuration = 0
+
+	[element.ice]
+		#冰块宽度系数（仅 x/z，高度 y 不变）：1.0 = 现状完全包裹；<1 收窄露出四肢；>1 加宽。
+		#Range: 0.2 ~ 3.0
+		blockWidth = 0.5
+

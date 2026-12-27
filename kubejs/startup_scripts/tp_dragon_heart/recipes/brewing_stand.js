@@ -1,13 +1,13 @@
 StartupEvents.registry("potion", event =>
 {
     const $PotionBuilder = Java.loadClass("dev.latvian.mods.kubejs.misc.PotionBuilder");
-    const _idb = id => "if_dragon_blessings:" + id;
+    const _idb = id => "elementcombat:" + id;
 
     // 能力效果
     [
-        "fire_attack",
-        "ice_attack",
-        "lightning_attack",
+        // "fire_attack",
+        // "ice_attack",
+        // "lightning_attack",
         "blaze",
         "frozen",
         "shocked"
@@ -46,44 +46,44 @@ StartupEvents.registry("potion", event =>
 MoreJSEvents.registerPotionBrewing(event =>
 {
     // 火
-    event.addPotionBrewing("iceandfire:fire_dragon_heart", "potioncore:magic_focus", "if_dragon_blessings:fire_attack");
+    event.addPotionBrewing("iceandfire:fire_dragon_heart", "potioncore:magic_focus", "elementcombat:fire_attack");
     // 火：时长
-    event.addPotionBrewing("xat:glowing_powder", "if_dragon_blessings:fire_attack", "if_dragon_blessings:long_fire_attack");
+    event.addPotionBrewing("xat:glowing_powder", "elementcombat:fire_attack", "elementcombat:long_fire_attack");
     // 火：等级
-    event.addPotionBrewing("iceandfire:fire_lily", "if_dragon_blessings:fire_attack", "if_dragon_blessings:strong_fire_attack");
+    event.addPotionBrewing("iceandfire:fire_lily", "elementcombat:fire_attack", "elementcombat:strong_fire_attack");
 
     // 冰
-    event.addPotionBrewing("iceandfire:ice_dragon_heart", "potioncore:magic_focus", "if_dragon_blessings:ice_attack");
+    event.addPotionBrewing("iceandfire:ice_dragon_heart", "potioncore:magic_focus", "elementcombat:ice_attack");
     // 冰：时长
-    event.addPotionBrewing("xat:glowing_powder", "if_dragon_blessings:ice_attack", "if_dragon_blessings:long_ice_attack");
+    event.addPotionBrewing("xat:glowing_powder", "elementcombat:ice_attack", "elementcombat:long_ice_attack");
     // 冰：等级
-    event.addPotionBrewing("iceandfire:frost_lily", "if_dragon_blessings:ice_attack", "if_dragon_blessings:strong_ice_attack");
+    event.addPotionBrewing("iceandfire:frost_lily", "elementcombat:ice_attack", "elementcombat:strong_ice_attack");
 
     // 电
-    event.addPotionBrewing("iceandfire:lightning_dragon_heart", "potioncore:magic_focus", "if_dragon_blessings:lightning_attack");
+    event.addPotionBrewing("iceandfire:lightning_dragon_heart", "potioncore:magic_focus", "elementcombat:lightning_attack");
     // 电：时长
-    event.addPotionBrewing("xat:glowing_powder", "if_dragon_blessings:lightning_attack", "if_dragon_blessings:long_lightning_attack");
+    event.addPotionBrewing("xat:glowing_powder", "elementcombat:lightning_attack", "elementcombat:long_lightning_attack");
     // 电：等级
-    event.addPotionBrewing("iceandfire:lightning_lily", "if_dragon_blessings:lightning_attack", "if_dragon_blessings:strong_lightning_attack");
+    event.addPotionBrewing("iceandfire:lightning_lily", "elementcombat:lightning_attack", "elementcombat:strong_lightning_attack");
 
     // 烈焰
-    event.addPotionBrewing("iceandfire:fire_dragon_blood", "potioncore:rust", "if_dragon_blessings:blaze");
+    event.addPotionBrewing("iceandfire:fire_dragon_blood", "potioncore:rust", "elementcombat:blaze");
     // 烈焰：时长
-    event.addPotionBrewing("minecraft:redstone", "if_dragon_blessings:blaze", "if_dragon_blessings:long_blaze");
+    event.addPotionBrewing("minecraft:redstone", "elementcombat:blaze", "elementcombat:long_blaze");
     // 烈焰：等级
-    event.addPotionBrewing("minecraft:glowstone_dust", "if_dragon_blessings:blaze", "if_dragon_blessings:strong_blaze");
+    event.addPotionBrewing("minecraft:glowstone_dust", "elementcombat:blaze", "elementcombat:strong_blaze");
 
     // 冰封
-    event.addPotionBrewing("iceandfire:ice_dragon_blood", "potioncore:rust", "if_dragon_blessings:frozen");
+    event.addPotionBrewing("iceandfire:ice_dragon_blood", "potioncore:rust", "elementcombat:frozen");
     // 冰封：时长
-    event.addPotionBrewing("minecraft:redstone", "if_dragon_blessings:frozen", "if_dragon_blessings:long_frozen");
+    event.addPotionBrewing("minecraft:redstone", "elementcombat:frozen", "elementcombat:long_frozen");
     // 冰封：等级
-    event.addPotionBrewing("minecraft:glowstone_dust", "if_dragon_blessings:frozen", "if_dragon_blessings:strong_frozen");
+    event.addPotionBrewing("minecraft:glowstone_dust", "elementcombat:frozen", "elementcombat:strong_frozen");
 
     // 感电
-    event.addPotionBrewing("iceandfire:lightning_dragon_blood", "potioncore:rust", "if_dragon_blessings:shocked");
+    event.addPotionBrewing("iceandfire:lightning_dragon_blood", "potioncore:rust", "elementcombat:shocked");
     // 感电：时长
-    event.addPotionBrewing("minecraft:redstone", "if_dragon_blessings:shocked", "if_dragon_blessings:long_shocked");
+    event.addPotionBrewing("minecraft:redstone", "elementcombat:shocked", "elementcombat:long_shocked");
     // 感电：等级
-    event.addPotionBrewing("minecraft:glowstone_dust", "if_dragon_blessings:shocked", "if_dragon_blessings:strong_shocked");
+    event.addPotionBrewing("minecraft:glowstone_dust", "elementcombat:shocked", "elementcombat:strong_shocked");
 });

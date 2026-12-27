@@ -1,0 +1,173 @@
+
+[reaction]
+	#元素反应总开关。true = 开启（默认）；false = 关闭。
+	enabled = true
+	#反应基础伤害：单个反应伤害 = 基础伤害 × (施加等级 × 已有等级 × 0.1)。
+	#Range: 0.0 ~ 1000.0
+	baseDamage = 10.0
+	#反应标记的基础持续时长（tick），作为冷却计时器。2 秒 = 40 tick。
+	#Range: 1 ~ 1200
+	reactionBaseDuration = 40
+	#反应冷却每级增量系数：冷却 = 基础 × (1 + (等级 - 1) × 此值)。
+	#Range: 0.0 ~ 10.0
+	cooldownPerLevel = 0.5
+	#反应特效粒子同步半径（格）：只向该范围内玩家发送反应特效包。
+	#Range: 8.0 ~ 256.0
+	syncDistance = 64.0
+
+[element]
+
+	[element.lightning]
+		#闪电链搜索半径上限（格）：随等级每级 +rangePerLevel 格，不超过此值。
+		#Range: 1 ~ 48
+		searchRange = 14
+		#闪电链搜索半径起始值（格），随等级每级 +rangePerLevel 格，封顶 searchRange。
+		#Range: 1 ~ 48
+		searchRangeBase = 8
+		#闪电链搜索半径每级成长量（格）。
+		#Range: 0 ~ 16
+		rangePerLevel = 2
+		#最多受到闪电链伤害的实体数量上限（不含被击中的中心目标）。
+		#Range: 1 ~ 32
+		maxTargets = 9
+		#闪电链目标数量起始值，随等级每级 +targetsPerLevel，封顶 maxTargets。
+		#Range: 1 ~ 32
+		maxTargetsBase = 6
+		#闪电链目标数量每级成长量。
+		#Range: 0 ~ 16
+		targetsPerLevel = 1
+		#雷元素攻击（lightning_attack）的最大有效等级，超过部分按此上限计算。
+		#Range: 1 ~ 10
+		maxLevel = 3
+		#中心目标（被击中的实体）受到的闪电伤害。
+		#Range: 0.0 ~ 100.0
+		centerDamage = 4.0
+		#第一个被链目标受到的基础闪电伤害，后续目标按 chainDamageDecay 逐级递减。
+		#Range: 0.0 ~ 100.0
+		chainDamageBase = 4.0
+		#每个后续被链目标的伤害递减比例（0~1）。例如 0.125 表示每级递减 12.5%。
+		#Range: 0.0 ~ 1.0
+		chainDamageDecay = 0.125
+		#闪电链触发冷却（tick），平衡 AOE 频率。下限 4（=200ms）为硬边界：设置过低时闪电链可能反复链到附近目标，造成无限伤害循环。
+		#Range: 4 ~ 200
+		cooldown = 10
+		#闪电链粒子效果的同步半径（格）：只向该范围内玩家发送粒子包。建议不小于闪电链搜索半径。
+		#Range: 8.0 ~ 256.0
+		syncDistance = 64.0
+		#雷元素攻击的伤害方式：true = 原版雷击；false = 魔法电（魔法伤害，不点燃不转换，默认）。
+		useVanillaLightning = false
+		#魔法电模式下是否把苦力怕转换成闪电苦力怕。true = 转换（默认）；false = 不转换。
+		magicCreeperConversion = true
+		#魔法电模式下，链式伤害是否归属攻击者（true = 拉仇恨 + 算玩家击杀 + 掉经验/掉落，默认；false = 无）。
+		chainKillCredit = true
+		#感电是否定身：true = 定身（每 tick 清零水平速度，默认）；false = 不定身（感电仅作反应标记）。注意：定身开启时击退会被清零，无法生效。
+		immobilize = true
+		#闪电链击退基础强度：中心目标与链式目标统一击退，方向为远离攻击者，随等级按倍率增长。0 = 不击退（默认）。注意：需关闭定身（immobilize=false）击退才会生效。
+		#Range: 0.0 ~ 10.0
+		knockbackBase = 0.0
+		#闪电链是否排除被动生物。false = 链到所有生物（默认）；true = 只链到敌对与中立生物（Enemy 或 NeutralMob）。
+		chainExcludePassive = false
+
+	[element.fire]
+		#火元素攻击（fire_attack）的最大有效等级，超过部分按此上限计算。
+		#Range: 1 ~ 10
+		maxLevel = 3
+		#火元素攻击的基础点燃时长（秒），随等级按倍率增长。
+		#Range: 0.0 ~ 120.0
+		burnDuration = 0.0
+		#火元素攻击的基础伤害，不依赖元素反应，随等级按倍率增长。
+		#Range: 0.0 ~ 100.0
+		centerDamage = 5.0
+		#火元素攻击的击退基础强度，随等级按倍率增长。0 = 不击退。
+		#Range: 0.0 ~ 10.0
+		knockbackBase = 1.5
+
+	[element.ice]
+		#冰元素攻击（ice_attack）的最大有效等级，超过部分按此上限计算。
+		#Range: 1 ~ 10
+		maxLevel = 3
+		#冰元素攻击施加缓慢/挖掘疲劳的基础时长（tick），随等级按倍率增长。
+		#Range: 1 ~ 1200
+		slowDuration = 200
+		#冰元素攻击施加缓慢/挖掘疲劳的等级（0 = I 级，2 = III 级）。
+		#Range: 0 ~ 10
+		slowAmplifier = 2
+		#冰元素攻击的基础伤害，不依赖元素反应，随等级按倍率增长。
+		#Range: 0.0 ~ 100.0
+		centerDamage = 0.0
+
+[combat]
+	#元素状态标记（烈焰/冰封/感电）的统一持续时长（tick）。3 秒 = 60 tick。
+	#Range: 1 ~ 1200
+	elementMarkerDuration = 60
+	#元素攻击每级强度增量系数：强度 = 1 + (等级 - 1) × 此值。0.25 表示每级 +25%。
+	#Range: 0.0 ~ 10.0
+	levelMultiplier = 0.25
+	#全局击退系数：所有元素击退强度统一乘以该值。1.0 = 不缩放。
+	#Range: 0.0 ~ 10.0
+	knockbackBase = 1.0
+
+[trigger]
+	#触发器总开关。true = 开启（默认）；false = 关闭（所有触发方式均不生效）。
+	enabled = true
+	#是否仅玩家可触发元素攻击。false = 所有活体实体均可触发（默认）；true = 仅玩家触发（元素攻击为玩家专属技能）。
+	playerOnly = false
+
+	[trigger.effectTrigger]
+		#效果触发开关：攻击者持有对应触发效果时触发元素攻击。true = 开启（默认）；false = 关闭。
+		enabled = true
+		#火元素攻击药水（基础，粗制药水 + 岩浆块）酿造配方开关。true = 启用（默认）；false = 禁用。
+		fire_attack_enable = false
+		#火元素攻击药水（长时，红石粉）酿造配方开关。true = 启用（默认）；false = 禁用。
+		fire_attack_long_enable = false
+		#火元素攻击药水（强效，萤石粉）酿造配方开关。true = 启用（默认）；false = 禁用。
+		fire_attack_strong_enable = false
+		#冰元素攻击药水（基础，粗制药水 + 蓝冰）酿造配方开关。true = 启用（默认）；false = 禁用。
+		ice_attack_enable = false
+		#冰元素攻击药水（长时，红石粉）酿造配方开关。true = 启用（默认）；false = 禁用。
+		ice_attack_long_enable = false
+		#冰元素攻击药水（强效，萤石粉）酿造配方开关。true = 启用（默认）；false = 禁用。
+		ice_attack_strong_enable = false
+		#雷元素攻击药水（基础，粗制药水 + 紫水晶块）酿造配方开关。true = 启用（默认）；false = 禁用。
+		lightning_attack_enable = false
+		#雷元素攻击药水（长时，红石粉）酿造配方开关。true = 启用（默认）；false = 禁用。
+		lightning_attack_long_enable = false
+		#雷元素攻击药水（强效，萤石粉）酿造配方开关。true = 启用（默认）；false = 禁用。
+		lightning_attack_strong_enable = false
+
+	[trigger.itemTrigger]
+		#物品触发开关：攻击者手持对应触发物品时触发元素攻击。true = 开启（默认）；false = 关闭。
+		enabled = false
+
+	[trigger.enchantTrigger]
+		#附魔触发开关：攻击者主手武器持有对应元素攻击附魔时触发元素攻击。true = 开启（默认）；false = 关闭。
+		enabled = false
+
+	[trigger.tic3Trigger]
+		#匠魂3 触发开关：攻击者主手匠魂工具持有对应元素攻击能力时触发元素攻击。true = 开启（默认）；false = 关闭。
+		enabled = true
+
+	[trigger.iafTrigger]
+		#是否还原冰火传说（IAF）火元素武器默认特效（点燃 + 击退）。false = 拦截，由本模组元素攻击接管（默认）；true = 还原 IAF 源特效。
+		useVanillaFire = false
+		#是否还原冰火传说（IAF）冰元素武器默认特效（冰冻 + 减速 + 击退）。false = 拦截，由本模组元素攻击接管（默认）；true = 还原 IAF 源特效。
+		useVanillaIce = false
+		#是否还原冰火传说（IAF）雷元素武器默认特效（落雷 + 击退）。false = 拦截，由本模组元素攻击接管（默认）；true = 还原 IAF 源特效。
+		useVanillaLightning = false
+
+	[trigger.fnTrigger]
+		#是否还原被遗忘的双截棍（FN）火元素双截棍默认特效（点燃 + 击退 + 对冰龙克制）。false = 拦截，由本模组元素攻击接管（默认）；true = 还原 FN 源特效。
+		useVanillaFire = false
+		#是否还原被遗忘的双截棍（FN）冰元素双截棍默认特效（冰冻 + 减速 + 击退 + 对火龙克制）。false = 拦截，由本模组元素攻击接管（默认）；true = 还原 FN 源特效。
+		useVanillaIce = false
+		#是否还原被遗忘的双截棍（FN）雷元素双截棍默认特效（落雷 + 闪电链 + 击退，闪电链含对龙克制）。false = 拦截，由本模组元素攻击接管（默认）；true = 还原 FN 源特效。
+		useVanillaLightning = false
+
+	[trigger.swiafTrigger]
+		#是否还原斯巴达的武器：冰火传说（SWIAF）火元素武器默认特效（点燃 + 击退）。false = 拦截，由本模组元素攻击接管（默认）；true = 还原 SWIAF 源特效。
+		useVanillaFire = false
+		#是否还原斯巴达的武器：冰火传说（SWIAF）冰元素武器默认特效（冰冻 + 减速）。false = 拦截，由本模组元素攻击接管（默认）；true = 还原 SWIAF 源特效。
+		useVanillaIce = false
+		#是否还原斯巴达的武器：冰火传说（SWIAF）雷元素武器默认特效（击退 + 落雷）。false = 拦截，由本模组元素攻击接管（默认）；true = 还原 SWIAF 源特效。
+		useVanillaLightning = false
+

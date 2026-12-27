@@ -1,0 +1,36 @@
+{
+    "type": "tconstruct:modifier",
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "tconstruct"
+        }
+    ],
+    "inputs": [
+        {
+            "item": "iceandfire:ice_dragon_heart"
+        },
+        {
+            "item": "tconstruct:slimesteel_ingot"
+        },
+        {
+            "item": "tconstruct:slimesteel_ingot"
+        },
+        {
+            "item": "iceandfire:ice_dragon_blood"
+        },
+        {
+            "item": "iceandfire:ice_dragon_blood"
+        }
+    ],
+    "level": {
+        "max": 3
+    },
+    "result": "elementcombat:ice_attack",
+    "slots": {
+        "upgrades": 1
+    },
+    "tools": {
+        "tag": "tconstruct:modifiable/melee/primary"
+    }
+}
