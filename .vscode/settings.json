@@ -33,5 +33,33 @@
     "files.associations": {
         "**/config/**/*.json": "jsonc",
         "**/kubejs/**/*.json": "jsonc"
-    }
+    },
+    "files.insertFinalNewline": true,
+    "files.trimFinalNewlines": true,
+    "files.trimTrailingWhitespace": true,
+    "editor.formatOnSave": true,
+    "editor.detectIndentation": false,
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "[html]": {
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true
+    },
+    "[javascript]": {
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true
+    },
+    "[jsonc]": {
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true
+    },
+    "[json]": {
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true
+    },
+    "editor.wordWrap": "off",
+    "js/ts.format.placeOpenBraceOnNewLineForFunctions": true,
+    "js/ts.format.placeOpenBraceOnNewLineForControlBlocks": true,
+    "html.format.wrapLineLength": 0,
+    "html.format.wrapAttributes": "preserve"
 }

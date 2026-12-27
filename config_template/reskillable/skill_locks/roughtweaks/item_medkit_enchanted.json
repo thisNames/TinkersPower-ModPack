@@ -2,11 +2,11 @@
     "locks": [
         {
             "id": "defense",
-            "level": 24
+            "level": 18
         },
         {
             "id": "magic",
-            "level": 16
+            "level": 18
         }
     ],
     "items": [

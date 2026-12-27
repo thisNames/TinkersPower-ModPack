@@ -22,6 +22,55 @@ ServerEvents.recipes(event =>
         _bount("disintegration_tablet")
     ]);
 
+    // 充能球
+    [
+        _this("acidglobcharge"),
+        _this("acidsplashcharge"),
+        _this("aetherwavecharge"),
+        _this("aquapulsecharge"),
+        _this("arcanelaserstormcharge"),
+        _this("blizzardcharge"),
+        _this("bloodleechcharge"),
+        _this("boulderblastcharge"),
+        _this("chaosorbcharge"),
+        _this("crystalshardcharge"),
+        _this("demonicblastcharge"),
+        _this("demonicsparkcharge"),
+        _this("devilstarcharge"),
+        _this("doomfireballcharge"),
+        _this("embercharge"),
+        _this("faeboltcharge"),
+        _this("frostboltcharge"),
+        _this("frostwebcharge"),
+        _this("hellfireballcharge"),
+        _this("icefireballcharge"),
+        _this("lifedraincharge"),
+        _this("lightballcharge"),
+        _this("lobdarklingscharge"),
+        _this("magmacharge"),
+        _this("mudshotcharge"),
+        _this("poisonraycharge"),
+        _this("poopcharge"),
+        _this("primeembercharge"),
+        _this("quillcharge"),
+        _this("scorchfireballcharge"),
+        _this("smitefireballcharge"),
+        _this("spectralboltcharge"),
+        _this("throwingscythecharge"),
+        _this("tricksterflarecharge"),
+        _this("tundracharge"),
+        _this("venomshotcharge"),
+        _this("waterjetcharge"),
+        _this("whirlwindcharge")
+    ].forEach(item =>
+    {
+        event.recipes.kubejs.shaped({ item: _bount("spectral_silt"), count: 2 }, [
+            [item, item, item],
+            [item, _bount("spectral_silt"), item],
+            [item, item, item]
+        ]);
+    });
+
     // 兽鞍
     event.remove({
         output: [
