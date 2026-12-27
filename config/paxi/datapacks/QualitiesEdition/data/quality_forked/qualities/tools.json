@@ -23,6 +23,8 @@
         "tconstruct:minotaur_axe",
         "tconstruct:flint_and_brick",
 
+        "tinkers_ingenuity:meteor_spear",
+
         "tinkers_battle_spades:battle_spade",
 
         "tinkers_katanas:fuma_shuriken",
@@ -31,7 +33,7 @@
         "tinkers_things:shovel",
         "tinkers_things:halberd",
         "tinkers_things:blockram",
-        
+
         "tinkers_thinking:paxel",
         "tinkers_thinking:knife",
         "tinkers_thinking:mace",
@@ -71,7 +73,7 @@
         "alexsmobs:ghostly_pickaxe",
         "alexsmobs:skelewag_sword",
         "alexsmobs:tendon_whip",
-        
+
         "spore:saber",
         "spore:greatsword",
         "spore:cleaver",
