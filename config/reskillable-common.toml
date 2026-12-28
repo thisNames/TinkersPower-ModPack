@@ -8,7 +8,7 @@ HealthBonus = false
 showTabButtons = true
 #Global scaling multiplier for XP costs.
 #Range: 0.1 ~ 10.0
-xpScalingMultiplier = 1.0
+xpScalingMultiplier = 2.0
 #Maximum level each skill can be upgraded to.
 #Range: 2 ~ 100
 maximumLevel = 32

@@ -74,31 +74,25 @@ StartupEvents.registry("item", event =>
     heartFire
         .maxStackSize(1)
         .rarity("epic")
-        // .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_fire.text1"))
-        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_fire.text2").yellow())
+        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_fire.text1").yellow())
+        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_fire.text2").gold())
         .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_fire.text3").gold())
-        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_fire.text4").gold())
         .tag("curios:charm");
 
     heartIce
         .maxStackSize(1)
         .rarity("epic")
-        // .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_ice.text1"))
-        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_ice.text2").color(Color.CYAN_DYE))
+        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_ice.text1").color(Color.CYAN_DYE))
+        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_ice.text2").gold())
         .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_ice.text3").gold())
-        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_ice.text4").gold())
         .tag("curios:charm");
 
     heartLightning
         .maxStackSize(1)
         .rarity("epic")
-        // .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text1"))
-        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text2").lightPurple())
-        // .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text3").red())
-        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text4").gold())
-        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text5").gold())
-        // .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text6").blue())
-        // .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text7").gray())
+        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text1").lightPurple())
+        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text2").gold())
+        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text3").gold())
         .tag("curios:charm");
 
     // 设置能力
