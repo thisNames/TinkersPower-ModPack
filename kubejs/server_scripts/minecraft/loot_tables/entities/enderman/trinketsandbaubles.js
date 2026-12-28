@@ -6,9 +6,9 @@ ServerEvents.entityLootTables(event =>
         {
             pool.killedByPlayer();
 
-            pool.addEmpty(96)
+            pool.addEmpty(95)
             pool.addItem("xat:ender_tiara")
-                .weight(4)
+                .weight(5)
                 .count(1);
         });
     });

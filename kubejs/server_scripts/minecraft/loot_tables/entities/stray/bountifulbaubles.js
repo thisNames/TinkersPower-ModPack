@@ -1,7 +1,15 @@
 ServerEvents.entityLootTables(event =>
 {
     event.modifyEntity("minecraft:stray", loot =>
-    { 
+    {
+        loot.addPool(pool =>
+        {
+            pool.killedByPlayer();
+
+            pool.addEmpty(95);
+            pool.addItem("bountifulbaubles:ring_overclocking").weight(5).count(1);
+        });
+
         loot.addPool(pool =>
         {
             pool.addFunction({

@@ -77,7 +77,7 @@
 		burnDuration = 5
 		#火元素攻击的基础伤害，不依赖元素反应，随等级按倍率增长。
 		#Range: 0.0 ~ 100.0
-		centerDamage = 5.0
+		centerDamage = 0.0
 		#火元素攻击的击退基础强度，随等级按倍率增长。0 = 不击退。
 		#Range: 0.0 ~ 10.0
 		knockbackBase = 1.5

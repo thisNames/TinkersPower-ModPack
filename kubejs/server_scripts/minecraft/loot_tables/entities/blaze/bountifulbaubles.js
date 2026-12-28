@@ -6,8 +6,8 @@ ServerEvents.entityLootTables(event =>
         {
             pool.killedByPlayer();
 
-            pool.addEmpty(94);
-            pool.addItem("bountifulbaubles:blaze_heart").weight(6).count(1);
+            pool.addEmpty(95);
+            pool.addItem("bountifulbaubles:blaze_heart").weight(5).count(1);
         });
     });
 });

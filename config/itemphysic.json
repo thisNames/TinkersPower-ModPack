@@ -527,7 +527,9 @@
         "{id:\"item\",item:\"resonant_synthesis:otherside_chestplate\"}",
         "{id:\"item\",item:\"resonant_synthesis:otherside_leggings\"}",
         "{id:\"item\",item:\"resonant_synthesis:otherside_boots\"}",
-        "{id:\"item\",item:\"resonant_synthesis:ring_silence\"}"
+        "{id:\"item\",item:\"resonant_synthesis:ring_silence\"}",
+        "{id:\"item\",item:\"tinkers_ingenuity:tinkers_medal\"}",
+        "{id:\"item\",item:\"tinkers_ingenuity:meteor_spear\"}"
       ],
       "isWhitelist": true
     }

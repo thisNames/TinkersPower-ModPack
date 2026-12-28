@@ -4,8 +4,10 @@ ServerEvents.entityLootTables(event =>
     {
         loot.addPool(pool =>
         {
-            pool.addEmpty(88);
-            pool.addItem("bountifulbaubles:bezoar").weight(12).count(1);
+            pool.killedByPlayer();
+
+            pool.addEmpty(92);
+            pool.addItem("bountifulbaubles:bezoar").weight(8).count(1);
         });
 
         loot.addPool(pool =>

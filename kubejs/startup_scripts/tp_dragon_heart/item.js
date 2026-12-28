@@ -94,11 +94,11 @@ StartupEvents.registry("item", event =>
         .rarity("epic")
         // .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text1"))
         .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text2").lightPurple())
-        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text3").red())
+        // .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text3").red())
         .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text4").gold())
         .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text5").gold())
-        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text6").blue())
-        .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text7").gray())
+        // .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text6").blue())
+        // .tooltip(Text.translatable("tooltip.tp_dragon_heart.dragons_heart_lightning.text7").gray())
         .tag("curios:charm");
 
     // 设置能力
