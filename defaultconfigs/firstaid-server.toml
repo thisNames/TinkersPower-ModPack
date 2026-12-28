@@ -116,7 +116,7 @@
 	allowOtherHealingItems = true
 	#指定睡觉时应恢复最大生命值的百分比
 	#范围：0.0 ~ 1.0
-	sleepHealPercentage = 0.88
+	sleepHealPercentage = 1
 	#外部回复将被乘以此值。若 "allowOtherHealingItems" 被禁用则无效
 	#范围：0.0 ~ 20.0
 	otherRegenMultiplier = 1.0

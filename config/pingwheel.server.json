@@ -1,0 +1,8 @@
+{
+  "defaultChannelMode": "AUTO",
+  "playerTrackingEnabled": true,
+  "otherEntityTrackingEnabled": true,
+  "allowSpectatorPing": false,
+  "msToRegenerate": 1000,
+  "rateLimit": 5
+}

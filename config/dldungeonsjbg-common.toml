@@ -13,10 +13,6 @@ Difficulty = "NORM"
 #This will try to give all dungeons a spawner density no greater than that typical 
 #of a size Large dungeon.  This mostly effects Small and Tiny dungeons.)
 "Cull Spawners" = true
-# If true all the dungeons will be in the huge size category.
-#(Note: There is a bug that creates empty spawners, which is more common with smaller dungeons 
-#where the spawneer are packed more densely, so is is probably best to keep this as true.)
-"All Huge" = true
 # If true entrance and "boss" rooms will have extra high ceilings, good with tall mobs.
 "Big Hubs" = false
 # If true all dungeons will have at least one entrance from the surface 
@@ -64,4 +60,77 @@ Difficulty = "NORM"
 #The categories for these items are healing, gear, and loot.
 #Range: 0 ~ 9
 "Common Chest C2" = 1
+#MIXED lets each dungeon's theme pick a size. Smaller dungeons can have more empty spawners.
+#Allowed Values: MIXED, TINY, SMALL, MEDIUM, LARGE, HUGE
+"Dungeon Size" = "HUGE"
+#Multiplies how wide rooms are. Bigger rooms means fewer of them.
+#Range: 0.5 ~ 3.0
+"Room Size" = 1.0
+#Multiplies how tall rooms are. Very tall rooms can poke out of the ground.
+#Range: 0.5 ~ 3.0
+"Room Height" = 1.0
+#If true, Room Height and Dungeon Depth can push ocean dungeons above the water.
+"Ocean Dungeons Above Water" = false
+#Moves dungeons down by this many blocks. Negative numbers move them up.
+#Range: -50 ~ 50
+"Dungeon Depth" = 0
+#Multiplies how many spawners dungeons have. Boss rooms keep their boss unless this is 0.
+#Range: 0.0 ~ 5.0
+"Spawner Amount" = 1.0
+#Multiplies how many chests dungeons have. Boss rooms keep their treasure unless this is 0.
+#Range: 0.0 ~ 5.0
+"Chest Amount" = 1.0
+#If false, spawners are never placed on ceilings.
+"Ceiling Spawners" = true
+#Multiplies the distance between dungeons.
+#Range: 0.5 ~ 10.0
+"Dungeon Spacing" = 1.0
+#Dungeons won't generate within this many chunks of 0, 0.
+#Range: 0 ~ 1000
+"Spawn Distance" = 0
+#The way into dungeons. RANDOM only picks BUILDING or RUIN if Easy Find is on.
+#Allowed Values: RANDOM, LADDER, STAIRS, BUILDING, RUIN, NONE
+"Entrance Style" = "RANDOM"
+#If false, entrance stairs don't have a pillar down the middle.
+"Stair Pillar" = true
+#Themes to turn off: common, dank, desert, frozen, jungle, mesa, nether, oceanic, urban, villagelike, volcanic
+"Disabled Themes" = []
+#Mobs that won't get spawners, like "minecraft:creeper".
+"Disabled Mobs" = []
+
+#How much of each feature dungeons have. THEME leaves it up to the dungeon's theme.
+[Style]
+	#Cave-like rooms.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	Caves = "THEME"
+	#Pools of water, lava or other blocks.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	Pools = "THEME"
+	#Pillars inside rooms.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	Pillars = "THEME"
+	#Small rooms inside bigger rooms.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	"Mini Rooms" = "THEME"
+	#Extra doors that can lead to side rooms.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	"Side Doors" = "THEME"
+	#Rooms without walls or a ceiling.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	"Open Rooms" = "THEME"
+	#Fences around open rooms.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	Fences = "THEME"
+	#Raised and sunken floors. Also makes rooms taller.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	"Height Changes" = "THEME"
+	#Rooms that mirror themselves.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	Symmetry = "THEME"
+	#How much is built inside rooms.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	Complexity = "THEME"
+	#Rooms that use different blocks from the rest of the dungeon.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	"Block Variety" = "THEME"
 

@@ -172,6 +172,8 @@ key_key.observable.profile:key.keyboard.f10
 key_key.pets:key.keyboard.unknown
 key_key.pickItem:key.mouse.middle
 key_key.pickup.item:key.keyboard.unknown
+key_key.pingwheel.open_settings:key.keyboard.b
+key_key.pingwheel.ping_location:key.mouse.5
 key_key.playerlist:key.keyboard.tab
 key_key.ponder.ponder:key.keyboard.w
 key_key.presencefootsteps.settings:key.keyboard.unknown

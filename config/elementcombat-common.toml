@@ -170,3 +170,4 @@
 		useVanillaIce = false
 		#是否还原斯巴达的武器：冰火传说（SWIAF）雷元素武器默认特效（击退 + 落雷）。false = 拦截，由本模组元素攻击接管（默认）；true = 还原 SWIAF 源特效。
 		useVanillaLightning = false
+

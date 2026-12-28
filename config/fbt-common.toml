@@ -1,0 +1,11 @@
+
+[battle_towers]
+	#Which ground makes which tower type, like 1.12 Battle Towers. Each line: blocks or #tags, separated by commas, = a tower type.
+	#A tower counts what the ground is at 9 spots under it (a snow layer on top, or snow the world will add later, counts as minecraft:snow).
+	#The line matched by the most spots picks the type; on a tie the line higher up wins.
+	#If more spots match no line at all, it's a normal tower: 1 in 5 smooth stone, else cobblestone
+	#(Nether towers: netherrack, End towers: end).
+	#Types: cobblestone, cobblestone_mossy, sandstone, ice, smoothstone, netherrack, jungle, basalt, end.
+	#The obsidian tower (fbt:obsidian_battletower) is always obsidian, whatever the ground.
+	groundTypes = ["minecraft:sand, minecraft:red_sand, minecraft:sandstone = sandstone", "minecraft:snow, minecraft:ice = ice", "minecraft:water = cobblestone_mossy", "#minecraft:leaves, #minecraft:logs, minecraft:lily_pad = cobblestone_mossy", "minecraft:basalt, minecraft:polished_basalt, minecraft:smooth_basalt = basalt"]
+
